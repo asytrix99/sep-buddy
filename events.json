@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-11-30T15:24:00.608Z",
+ "updatedAt": "2026-12-01T22:36:18.511Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 49
+   "count": 54
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "manual": {
    "ok": true,
@@ -450,6 +450,19 @@
    "description": "Music · Ett år räcker inte för att fira sju decennier av musik! Våren 2027 fortsätter Sven Ingvars jubileumsfirandet med \"Igår, idag, imorgon...igen\". Med Oscar Magnusson i spetsen bjuder bandet på stora hits, stillsamma ballader och berättelser från sin långa historia. En kväll fylld av spelglädje, minnen och en låtskatt som förenar generationer. Längd: cirka 1 timme 45 minuter (ej paus) Arrangör",
    "lat": 58.41323,
    "lon": 15.61516
+  },
+  {
+   "id": "city-mia-ska-ringer-no-more-to-give-sista-ma--2027-05-08",
+   "source": "city",
+   "title": "Mia Skäringer: No More To Give - Sista Måltiden",
+   "start": "2027-05-08T20:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Saab Arena, Gumpekullavägen 1",
+   "url": "https://www.ticketmaster.se/event/mia-skaringer-no-more-to-give-sista-maltiden-biljetter/366888408",
+   "description": "Arts & Theatre · Förra gången fyllde hon arenorna utan en enda fuck kvar att ge. Nu har Mia Skäringer fyllt 50, tömt förrådet helt och bestämt sig för det enda rimliga: att göra det större. Efter spelperioden på China Teatern i Stockholm skalas No More To Give -- Sista måltiden upp till arenaformat. \"Förra gången vi sågs hade jag inga fucks kvar att ge. Nu har jag inget kvar att ge överhuvudtaget.",
+   "lat": 58.41695,
+   "lon": 15.63608
   },
   {
    "id": "liu-register-for-may-june-exams-2027-05-14",
