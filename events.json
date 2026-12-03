@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-01T22:36:18.511Z",
+ "updatedAt": "2026-12-03T03:47:15.867Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 54
+   "count": 50
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 51
+   "count": 52
   },
   "manual": {
    "ok": true,
@@ -231,6 +231,19 @@
    "location": "",
    "url": "https://liu.se/student/dagens-tentor",
    "description": "Exams start 18 Mar and registration closes 10 calendar days before each exam (around 8 Mar). Register in the LiU app / Lisam."
+  },
+  {
+   "id": "city-lille-prinsen-pa-is-2027-03-01",
+   "source": "city",
+   "title": "Lille prinsen på is",
+   "start": "2027-03-01T18:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
+   "url": "https://www.ticketmaster.se/event/lille-prinsen-pa-is-biljetter/955788357",
+   "description": "Arts & Theatre · Lille prinsen på is Officiellt licensierad isshow \"Vi är ansvariga för dem vi har tämjt...\" \"För mig är du fortfarande bara en liten pojke, precis som hundratusen andra små pojkar. Och jag behöver dig inte. Du behöver inte heller mig. För dig är jag bara en räv bland hundratusen andra rävar. Men om du tämjer mig, kommer vi att behöva varandra. Du blir den ende pojken i hela världe",
+   "lat": 58.41323,
+   "lon": 15.61516
   },
   {
    "id": "city-the-lord-of-the-rings-the-hobbit-a-symph-2027-03-04",
