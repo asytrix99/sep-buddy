@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-04T05:11:55.108Z",
+ "updatedAt": "2026-12-05T13:18:21.010Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 45
+   "count": 35
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 51
+   "count": 50
   },
   "manual": {
    "ok": true,
