@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-08T15:28:47.348Z",
+ "updatedAt": "2026-12-09T17:54:20.272Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 23
+   "count": 19
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 49
+   "count": 50
   },
   "manual": {
    "ok": true,
@@ -212,11 +212,11 @@
    "id": "city-daniel-sloss-bitter-2027-02-27",
    "source": "city",
    "title": "Daniel Sloss: Bitter",
-   "start": "2027-02-27T19:30:00",
+   "start": "2027-02-27T17:00:00",
    "end": null,
    "allDay": false,
    "location": "Garden, Konsert & Kongress, Konsistoriegatan 7",
-   "url": "https://www.ticketmaster.se/event/daniel-sloss-bitter-biljetter/1544485984",
+   "url": "https://www.ticketmaster.se/event/daniel-sloss-bitter-biljetter/184829226",
    "description": "Arts & Theatre · DON'T MISS your chance to catch one of the biggest global names in live stand-up, as Scotland's international comedy superstar Daniel Sloss unleashes his brilliant and devastatingly hilarious brand-new show \"BITTER\" Daniel's massive live tours span 55 countries (so far)including selling out 9 New York off-Broadway theatre seasons. He has been performing standup for more than half ",
    "lat": 58.41323,
    "lon": 15.61516
