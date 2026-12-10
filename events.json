@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-09T17:54:20.272Z",
+ "updatedAt": "2026-12-10T19:39:15.987Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 19
+   "count": 18
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 50
+   "count": 51
   },
   "manual": {
    "ok": true,
@@ -25,6 +25,19 @@
    "location": "",
    "url": "https://liu.se/artikel/terminstider",
    "description": "Spring term runs 15 Jan – 6 Jun 2027. Remember to register on your courses in the LiU app / Studentportalen."
+  },
+  {
+   "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
+   "source": "city",
+   "title": "Robert Gustafsson & Niklas Källner: DIALEKTER, TYPER och lite DÅRSKAP",
+   "start": "2027-01-29T19:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
+   "url": "https://www.ticketmaster.se/event/robert-gustafsson--niklas-kallner-dialekter-typer-och-lite-darskap-biljetter/838829395",
+   "description": "Arts & Theatre · Robert Gustafsson & Niklas Källner: DIALEKTER, TYPER och lite DÅRSKAP - En talkshow om konsten att vara en komikerjävel Medverkande: Robert Gustafsson och Niklas Källner Journalisten Niklas Källner bjuder in komikern Robert Gustafsson till en talkshow där publiken får möta mannen bakom maskerna och veta hemligheterna bakom Roberts klassiska karaktärer. Niklas Källner har en särski",
+   "lat": 58.41323,
+   "lon": 15.61516
   },
   {
    "id": "city-nicole-saboune-2027-01-30",
@@ -439,6 +452,19 @@
    "lon": 15.61516
   },
   {
+   "id": "city-linko-pings-storbandsfestival-2027-04-17",
+   "source": "city",
+   "title": "LINKÖPINGS STORBANDSFESTIVAL",
+   "start": "2027-04-17T16:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
+   "url": "https://www.ticketmaster.se/event/linkopings-storbandsfestival-biljetter/1832266755",
+   "description": "Music · Succén är tillbaka! Kom och dansa loss på Storbandsfestivalen! Den 17 april kl. 16.00--23.00 bjuder Linköpings Storbandsfestival in till en fullspäckad helkväll fylld av spelglädje på Linköping Konsert & Kongress. Med 10 fantastiska storband som bjuder på sprakande konserter och svängig dansgala på två scener så blir det en kväll du sent glömmer! Mat & dryck: Förhöj stämningen med god mat ",
+   "lat": 58.41323,
+   "lon": 15.61516
+  },
+  {
    "id": "city-en-ja-kla-massa-schlager-magnus-carlsson-2027-04-24",
    "source": "city",
    "title": "EN JÄKLA MASSA SCHLAGER - Magnus Carlsson & Linda Bengtzing",
@@ -487,6 +513,19 @@
    "location": "",
    "url": "https://liu.se/student/dagens-tentor",
    "description": "Exam period vt2 is 31 May–4 Jun; registration closes 10 calendar days before each exam."
+  },
+  {
+   "id": "city-cindy-mitt-livspyssel-2027-05-14",
+   "source": "city",
+   "title": "Cindy - Mitt livspyssel",
+   "start": "2027-05-14T19:30:00",
+   "end": null,
+   "allDay": false,
+   "location": "Backstage, Konsert & Kongress, Vasavägen 18",
+   "url": "https://www.ticketmaster.se/event/cindy-mitt-livspyssel-biljetter/2034695480",
+   "description": "Arts & Theatre · Jag är Åtvidabergs kändaste mamma och största influencer. Jag jobbar 70% inom äldrevården, tar hand om tre barn, en karlslok och försöker dessutom bli proffspysslare. Hur får jag livet att gå ihop och hur reser man sig när man blivit oinbjuden till Mammagalan och Musikhjälpen för femtioelfte året i rad? Hur tjatar man till sig en graviditet, ett soptunneskydd och håller sexlivet i",
+   "lat": 58.41419,
+   "lon": 15.61469
   },
   {
    "id": "city-janne-schaffer-my-music-story-band-2027-05-16",
