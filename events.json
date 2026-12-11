@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-10T19:39:15.987Z",
+ "updatedAt": "2026-12-11T20:49:28.553Z",
  "sources": {
   "other:studentlivet": {
-   "ok": true,
-   "count": 18
+   "ok": false,
+   "error": "HTTP 500"
   },
   "city:ticketmaster": {
    "ok": true,
@@ -437,6 +437,19 @@
    "description": "Arts & Theatre · Bästa vännerna Lovisa \"Laki\" Karlsson och Carl Tuleus ger sig ut på Sverigeturné med podden Hör Här!. Nu lämnar duon studion för att möta publiken live -- med samma kaotiska humor, ofiltrerade samtal och energi som gjort podden till en favorit bland lyssnarna. Längd: 90 min, ingen paus Åldersgräns: 16 år Arrangör: All Things Live Läs våra köpvillkor här!",
    "lat": 58.41178,
    "lon": 15.61938
+  },
+  {
+   "id": "city-isaac-and-the-soul-machine-a-tribute-to--2027-04-15",
+   "source": "city",
+   "title": "Isaac And The Soul Machine - A Tribute To Tom Jones",
+   "start": "2027-04-15T19:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
+   "url": "https://www.ticketmaster.se/event/isaac-and-the-soul-machine-a-tribute-to-tom-jones-biljetter/173748547",
+   "description": "Music · Under 90 intensiva minuter tar Isaac And The Soul Machine med publiken på en musikalisk resa genom Tom Jones fantastiska karriär. Men det här är mer än en tributekonsert. Mellan låtar som bland andra It's Not Unusual, Delilah, She´s A Lady och Sex Bomb berättas historien om pojken från Wales som blev en av världens största entertainers, om vänskapen med Elvis Presley, Las Vegas-åren och de",
+   "lat": 58.41323,
+   "lon": 15.61516
   },
   {
    "id": "city-fredrik-andersson-too-soon-2027-04-16",
