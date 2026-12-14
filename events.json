@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-13T19:02:34.006Z",
+ "updatedAt": "2026-12-14T20:49:27.495Z",
  "sources": {
   "other:studentlivet": {
-   "ok": false,
-   "error": "HTTP 500"
+   "ok": true,
+   "count": 5
   },
   "city:ticketmaster": {
    "ok": true,
@@ -178,7 +178,7 @@
    "allDay": false,
    "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
    "url": "https://www.ticketmaster.se/event/night-of-famous-musicals-the-greatest-musical-hits-of-our-time-biljetter/1366827284",
-   "description": "Arts & Theatre · Night of Famous Musicals är en storslagen hyllning till musikalernas magi! Här bjuds publiken på de största musikaliska höjdpunkterna från Broadway och West End, framförda av internationella stjärnsolister, kör, liveband och dansare. Showen är fylld av tidlösa favoriter och moderna klassiker från Les Misérables, Chess, The Lion King, Moulin Rouge och många fler. Publiken får också",
+   "description": "Music · Night of Famous Musicals är en storslagen hyllning till musikalernas magi! Här bjuds publiken på de största musikaliska höjdpunkterna från Broadway och West End, framförda av internationella stjärnsolister, kör, liveband och dansare. Showen är fylld av tidlösa favoriter och moderna klassiker från Les Misérables, Chess, The Lion King, Moulin Rouge och många fler. Publiken får också njuta av",
    "lat": 58.41323,
    "lon": 15.61516
   },
