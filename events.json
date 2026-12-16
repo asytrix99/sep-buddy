@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-14T20:49:27.495Z",
+ "updatedAt": "2026-12-16T00:20:43.125Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "city:ticketmaster": {
    "ok": true,
@@ -25,6 +25,19 @@
    "location": "",
    "url": "https://liu.se/artikel/terminstider",
    "description": "Spring term runs 15 Jan – 6 Jun 2027. Remember to register on your courses in the LiU app / Studentportalen."
+  },
+  {
+   "id": "hg-the-homecoming-night-back-to-where-we-be-2027-01-15",
+   "source": "hg",
+   "title": "THE HOMECOMING NIGHT - BACK TO WHERE WE BELONG",
+   "start": "2027-01-15T17:00:00.000Z",
+   "end": "2027-01-15T21:00:00.000Z",
+   "allDay": false,
+   "location": "Kårhus Ryds Herrgård",
+   "url": "https://studentlivet.se/events/",
+   "description": "By HRarkiet · THE HOMECOMING NIGHT - BACK TO WHERE WE BELONG Hej alla PULSare! Vad brukar man säga? Borta bra, men hemma bäst?! Efter julledighetens lugna dagar är det äntligen dags att återvända till det vi alla saknat, (förhoppningsvis) studentlivet, PULSarna och allt däremellan. Innan kommande termin drar igång finns det ett datum ni verkligen borde reservera. HRarkiet bjuder in till THE HOMECO",
+   "lat": 58.4099051,
+   "lon": 15.5633609
   },
   {
    "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
