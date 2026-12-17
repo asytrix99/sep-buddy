@@ -1,13 +1,13 @@
 {
- "updatedAt": "2026-12-16T15:22:21.081Z",
+ "updatedAt": "2026-12-17T10:56:46.747Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 6
+   "count": 4
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 48
+   "count": 47
   },
   "manual": {
    "ok": true,
@@ -25,6 +25,19 @@
    "location": "",
    "url": "https://liu.se/artikel/terminstider",
    "description": "Spring term runs 15 Jan – 6 Jun 2027. Remember to register on your courses in the LiU app / Studentportalen."
+  },
+  {
+   "id": "karhus-once-upon-kk-2027-01-15",
+   "source": "karhus",
+   "title": "Once upon KK",
+   "start": "2027-01-15T17:00:00.000Z",
+   "end": "2027-01-15T20:30:00.000Z",
+   "allDay": false,
+   "location": "Kårhuset Kollektivet",
+   "url": "https://studentlivet.se/events/",
+   "description": "By Oralspex · ONCE UPON A KK – A DISNEY EVENING 🏰👸🏼 ##------ English down below ------## ✨Bibbidi-bobbidi-boo - Är du redo för en kväll där sagor blir verklighet? ✨ Den 15 januari bjuder vi in till Once upon a KK, en magisk kompissittning där disney tar över kvällen! Ta med din prins, prinsessa, sidekick eller kanske din alldeles egna skurk och gör dig redo för en kväll fylld av Disney-magi, tr",
+   "lat": 58.4117958,
+   "lon": 15.6193674
   },
   {
    "id": "hg-the-homecoming-night-back-to-where-we-be-2027-01-15",
