@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-17T10:56:46.747Z",
+ "updatedAt": "2026-12-18T10:31:35.932Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 4
+   "count": 3
   },
   "city:ticketmaster": {
    "ok": true,
@@ -500,6 +500,19 @@
    "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
    "url": "https://www.ticketmaster.se/event/linkopings-storbandsfestival-biljetter/1832266755",
    "description": "Music · Succén är tillbaka! Kom och dansa loss på Storbandsfestivalen! Den 17 april kl. 16.00--23.00 bjuder Linköpings Storbandsfestival in till en fullspäckad helkväll fylld av spelglädje på Linköping Konsert & Kongress. Med 10 fantastiska storband som bjuder på sprakande konserter och svängig dansgala på två scener så blir det en kväll du sent glömmer! Mat & dryck: Förhöj stämningen med god mat ",
+   "lat": 58.41323,
+   "lon": 15.61516
+  },
+  {
+   "id": "city-best-of-lennie-norman-standup-2027-04-18",
+   "source": "city",
+   "title": "Best of Lennie Norman Standup",
+   "start": "2027-04-18T17:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Garden, Konsert & Kongress, Konsistoriegatan 7",
+   "url": "https://www.ticketmaster.se/event/best-of-lennie-norman-standup-biljetter/685449796",
+   "description": "Arts & Theatre · Lennie Norman är tillbaka med Best of Lennie Norman Standup -- en föreställning fylld av humor, träffsäkra betraktelser och mängder av skratt! Efter 38 år i standupens tjänst och närmare 5 000 framträdanden är det dags att plocka russinen ur kakan. Det blir en härlig blandning av dråpliga funderingar om livet, oväntade självupplevda händelser, anekdoter och självklart en och annan",
    "lat": 58.41323,
    "lon": 15.61516
   },
