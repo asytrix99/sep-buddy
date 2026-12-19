@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:31:35.932Z",
+ "updatedAt": "2026-12-19T10:00:39.394Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
@@ -578,6 +578,19 @@
    "description": "Arts & Theatre · Jag är Åtvidabergs kändaste mamma och största influencer. Jag jobbar 70% inom äldrevården, tar hand om tre barn, en karlslok och försöker dessutom bli proffspysslare. Hur får jag livet att gå ihop och hur reser man sig när man blivit oinbjuden till Mammagalan och Musikhjälpen för femtioelfte året i rad? Hur tjatar man till sig en graviditet, ett soptunneskydd och håller sexlivet i",
    "lat": 58.41419,
    "lon": 15.61469
+  },
+  {
+   "id": "city-jag-a-r-carola-en-musikalisk-livsbera-tt-2027-05-15",
+   "source": "city",
+   "title": "Jag är Carola – En musikalisk livsberättelse",
+   "start": "2027-05-15T19:00:00",
+   "end": null,
+   "allDay": false,
+   "location": "Linköping Konsert & Kongress, Konsistoriegatan 7",
+   "url": "https://www.ticketmaster.se/event/jag-ar-carola--en-musikalisk-livsberattelse-biljetter/480745491",
+   "description": "Arts & Theatre · Carola Häggkvist fortsätter segertåget med Jag är Carola -- kommer till Linköping den 15 maj med sin vår- och sommarturné Den 8 september, i samband med sin 60-årsdag, släppte Carola Häggkvist sin första bok. I självbiografin Jag är Carola, som skildrar uppväxten och hennes liv fram till 2000, berättar hon för första gången sin egen historia. En berättelse som hon även gett liv ti",
+   "lat": 58.41323,
+   "lon": 15.61516
   },
   {
    "id": "city-janne-schaffer-my-music-story-band-2027-05-16",
