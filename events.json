@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-21T11:46:31.767Z",
+ "updatedAt": "2026-12-22T11:33:18.584Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 3
+   "count": 4
   },
   "city:ticketmaster": {
    "ok": true,
@@ -51,6 +51,19 @@
    "description": "By HRarkiet · THE HOMECOMING NIGHT - BACK TO WHERE WE BELONG Hej alla PULSare! Vad brukar man säga? Borta bra, men hemma bäst?! Efter julledighetens lugna dagar är det äntligen dags att återvända till det vi alla saknat, (förhoppningsvis) studentlivet, PULSarna och allt däremellan. Innan kommande termin drar igång finns det ett datum ni verkligen borde reservera. HRarkiet bjuder in till THE HOMECO",
    "lat": 58.4099051,
    "lon": 15.5633609
+  },
+  {
+   "id": "karhus-torsdagskro-ken-2027-01-21",
+   "source": "karhus",
+   "title": "Torsdagskröken",
+   "start": "2027-01-21T14:00:00.000Z",
+   "end": "2027-01-21T17:00:00.000Z",
+   "allDay": false,
+   "location": "Kårhus Kårallen",
+   "url": "https://studentlivet.se/events/",
+   "description": "By TorsdagsKröken · Varje torsdag mellan 15 och 18 anordnas Torsdagskröken i Baljan av KrökenKrew. Kylarna är proppfulla av smakrik öl och ger dig chansen att testa på något nytt eller dricka en gammal klassiker du länge saknat. Ingen torsdag är den andra lik och vi har lite då och då specialkrökar där vi lyfter fram en viss typ av öl eller ett visst tema. Är du intresserad av att arrangera någon ",
+   "lat": 58.4008709,
+   "lon": 15.5783857
   },
   {
    "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
