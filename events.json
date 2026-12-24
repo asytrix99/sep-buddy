@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-23T11:27:18.627Z",
+ "updatedAt": "2026-12-24T11:27:14.222Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 4
+   "count": 5
   },
   "city:ticketmaster": {
    "ok": true,
@@ -64,6 +64,19 @@
    "description": "By TorsdagsKröken · Varje torsdag mellan 15 och 18 anordnas Torsdagskröken i Baljan av KrökenKrew. Kylarna är proppfulla av smakrik öl och ger dig chansen att testa på något nytt eller dricka en gammal klassiker du länge saknat. Ingen torsdag är den andra lik och vi har lite då och då specialkrökar där vi lyfter fram en viss typ av öl eller ett visst tema. Är du intresserad av att arrangera någon ",
    "lat": 58.4008709,
    "lon": 15.5783857
+  },
+  {
+   "id": "karhus-lingsektionens-halvtidssittning-2027-2027-01-23",
+   "source": "karhus",
+   "title": "Lingsektionens halvtidssittning 2027",
+   "start": "2027-01-23T16:30:00.000Z",
+   "end": "2027-01-23T20:00:00.000Z",
+   "allDay": false,
+   "location": "Kårhuset Kollektivet",
+   "url": "https://studentlivet.se/events/",
+   "description": "By Lingsektionen · God Afton, kära Ling-tvåor! 💜💛💜 Nu har stunden äntligen kommit! Efter månader av hårda prövningar, otaliga timmar framför böckerna och en och annan sömnlös natt har Ni nått halvvägs genom er ärofyllda utbildning. Detta stordåd kan naturligtvis icke passera obemärkt förbi! Det vore högst olämpligt att låta en sådan bedrift gå utan firande. Därför kallas Ni härmed till en högti",
+   "lat": 58.4117958,
+   "lon": 15.6193674
   },
   {
    "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
