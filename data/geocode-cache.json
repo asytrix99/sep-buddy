@@ -67,5 +67,9 @@
  "platensgatan 3, linköping, sverige": {
   "lat": 58.4117137,
   "lon": 15.6208333
+ },
+ "linköpings universitet": {
+  "lat": 58.3977911,
+  "lon": 15.5754544
  }
 }

@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-25T11:30:02.869Z",
+ "updatedAt": "2026-12-26T10:57:45.180Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 5
+   "count": 6
   },
   "city:ticketmaster": {
    "ok": true,
@@ -77,6 +77,19 @@
    "description": "By Lingsektionen · God Afton, kära Ling-tvåor! 💜💛💜 Nu har stunden äntligen kommit! Efter månader av hårda prövningar, otaliga timmar framför böckerna och en och annan sömnlös natt har Ni nått halvvägs genom er ärofyllda utbildning. Detta stordåd kan naturligtvis icke passera obemärkt förbi! Det vore högst olämpligt att låta en sådan bedrift gå utan firande. Därför kallas Ni härmed till en högti",
    "lat": 58.4117958,
    "lon": 15.6193674
+  },
+  {
+   "id": "other-n0lle-paketet-vt27-2027-01-25",
+   "source": "other",
+   "title": "N0lle-paketet VT27",
+   "start": "2027-01-25T06:45:00.000Z",
+   "end": "2027-02-07T22:59:00.000Z",
+   "allDay": false,
+   "location": "Linköpings universitet",
+   "url": "https://studentlivet.se/events/",
+   "description": "By Huvudfadderiet SSK-L · I n0llepaketet ingår: Äopop sittning, sektionssittningen + annat. I detta paket får du även delta i alla våra roliga aktiviteter som vi planerat inför Nolle-p under två roliga veckor. Vi huvudfaddrar längtar så mycket efter att få träffa er!",
+   "lat": 58.3977911,
+   "lon": 15.5754544
   },
   {
    "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
