@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:57:45.180Z",
+ "updatedAt": "2026-12-27T11:08:55.305Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "city:ticketmaster": {
    "ok": true,
-   "count": 45
+   "count": 44
   },
   "manual": {
    "ok": true,
