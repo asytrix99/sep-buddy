@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-27T11:08:55.305Z",
+ "updatedAt": "2026-12-28T13:02:55.668Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 6
+   "count": 7
   },
   "city:ticketmaster": {
    "ok": true,
@@ -90,6 +90,17 @@
    "description": "By Huvudfadderiet SSK-L · I n0llepaketet ingår: Äopop sittning, sektionssittningen + annat. I detta paket får du även delta i alla våra roliga aktiviteter som vi planerat inför Nolle-p under två roliga veckor. Vi huvudfaddrar längtar så mycket efter att få träffa er!",
    "lat": 58.3977911,
    "lon": 15.5754544
+  },
+  {
+   "id": "other-nathalia-x-hund-begraven-27-1-jd-flamman-2027-01-27",
+   "source": "other",
+   "title": "NATHALIA x HUND BEGRAVEN • 27/1 • JD • FLAMMAN",
+   "start": "2027-01-27T18:00:00.000Z",
+   "end": "2027-01-27T22:00:00.000Z",
+   "allDay": false,
+   "location": "Flamman",
+   "url": "https://studentlivet.se/events/",
+   "description": "By John Doe · HUVUDAKT - NATHALIA Efter tiden i hyllade Lover’s Skit är Nathalia Aránguiz aktuell med sin solokarriär under namnet NATHALIA. Med debutprojektet Miss 101 rör hon sig mellan rock, postpunk, hiphop och elektronisk dansmusik. Detta vill ni INTE missa! FÖRBAND - HUND BEGRAVEN Från Malmös undergroundscen kommer Hund Begraven med sin alldeles egna tolkning av postpunk. Trasig elektronik, "
   },
   {
    "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
