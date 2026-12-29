@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-28T13:02:55.668Z",
+ "updatedAt": "2026-12-29T12:29:16.681Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 7
+   "count": 8
   },
   "city:ticketmaster": {
    "ok": true,
@@ -101,6 +101,19 @@
    "location": "Flamman",
    "url": "https://studentlivet.se/events/",
    "description": "By John Doe · HUVUDAKT - NATHALIA Efter tiden i hyllade Lover’s Skit är Nathalia Aránguiz aktuell med sin solokarriär under namnet NATHALIA. Med debutprojektet Miss 101 rör hon sig mellan rock, postpunk, hiphop och elektronisk dansmusik. Detta vill ni INTE missa! FÖRBAND - HUND BEGRAVEN Från Malmös undergroundscen kommer Hund Begraven med sin alldeles egna tolkning av postpunk. Trasig elektronik, "
+  },
+  {
+   "id": "karhus-torsdagskro-ken-2027-01-28",
+   "source": "karhus",
+   "title": "Torsdagskröken",
+   "start": "2027-01-28T14:00:00.000Z",
+   "end": "2027-01-28T17:00:00.000Z",
+   "allDay": false,
+   "location": "Kårhus Kårallen",
+   "url": "https://studentlivet.se/events/",
+   "description": "By TorsdagsKröken · Varje torsdag mellan 15 och 18 anordnas Torsdagskröken i Baljan av KrökenKrew. Kylarna är proppfulla av smakrik öl och ger dig chansen att testa på något nytt eller dricka en gammal klassiker du länge saknat. Ingen torsdag är den andra lik och vi har lite då och då specialkrökar där vi lyfter fram en viss typ av öl eller ett visst tema. Är du intresserad av att arrangera någon ",
+   "lat": 58.4008709,
+   "lon": 15.5783857
   },
   {
    "id": "city-robert-gustafsson-niklas-ka-llner-dialek-2027-01-29",
