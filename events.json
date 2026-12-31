@@ -1,9 +1,9 @@
 {
- "updatedAt": "2026-12-30T11:51:11.817Z",
+ "updatedAt": "2026-12-31T12:17:24.811Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 8
+   "count": 9
   },
   "city:ticketmaster": {
    "ok": true,
@@ -15,6 +15,19 @@
   }
  },
  "events": [
+  {
+   "id": "other-japanese-new-year-event-with-swea-ters-2027-01-09",
+   "source": "other",
+   "title": "Japanese New Year event with Sweäters",
+   "start": "2027-01-09T13:00:00.000Z",
+   "end": "2027-02-09T15:00:00.000Z",
+   "allDay": false,
+   "location": "Campus Valla",
+   "url": "https://studentlivet.se/events/",
+   "description": "By East Asian Association · 🎍 Oshiruko — Japanese Winter Food & Culture 🇯🇵 Happy New Year! あけましておめでとうございます！ Celebrate Japanese New Year with us in Linköping! Would you like to experience Japanese New Year traditions while enjoying something warm and delicious? Join us for a cozy afternoon where you can try Oshiruko, a traditional Japanese sweet red bean soup with chewy mochi, often enjoyed duri",
+   "lat": 58.3977911,
+   "lon": 15.5754544
+  },
   {
    "id": "liu-spring-term-starts-2027-01-15",
    "source": "liu",
