@@ -1,9 +1,9 @@
 {
- "updatedAt": "2027-01-01T12:46:13.818Z",
+ "updatedAt": "2027-01-02T11:27:35.577Z",
  "sources": {
   "other:studentlivet": {
    "ok": true,
-   "count": 9
+   "count": 10
   },
   "city:ticketmaster": {
    "ok": true,
@@ -88,6 +88,19 @@
    "location": "Kårhuset Kollektivet",
    "url": "https://studentlivet.se/events/",
    "description": "By Lingsektionen · God Afton, kära Ling-tvåor! 💜💛💜 Nu har stunden äntligen kommit! Efter månader av hårda prövningar, otaliga timmar framför böckerna och en och annan sömnlös natt har Ni nått halvvägs genom er ärofyllda utbildning. Detta stordåd kan naturligtvis icke passera obemärkt förbi! Det vore högst olämpligt att låta en sådan bedrift gå utan firande. Därför kallas Ni härmed till en högti",
+   "lat": 58.4117958,
+   "lon": 15.6193674
+  },
+  {
+   "id": "karhus-innediscot-2027-2027-01-23",
+   "source": "karhus",
+   "title": "Innediscot 2027",
+   "start": "2027-01-23T21:00:00.000Z",
+   "end": "2027-01-24T02:00:00.000Z",
+   "allDay": false,
+   "location": "Kårhuset Kollektivet",
+   "url": "https://studentlivet.se/events/",
+   "description": "By forte! · INNEDISCOT 2027 **THIS INFORMATION WILL FOLLOW IN ENGLISH BELOW** Är du redo på att starta vårterminen med den absolut fetaste festen på Kårhuset Kollektivet? Det är vi! Vi i forte tar över KK för en kväll som du sent kommer att glömma. Vi tömmer våra förråd och tar med varenda lampa och högtalare för att göra KK till något du aldrig tidigare har skådat! På INNEDISCOT hittar du 3 dansg",
    "lat": 58.4117958,
    "lon": 15.6193674
   },
